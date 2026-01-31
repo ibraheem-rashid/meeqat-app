@@ -1,0 +1,55 @@
+{
+  "expo": {
+    "name": "meeqatapp",
+    "slug": "meeqatapp",
+    "version": "1.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#002720"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.meeqat.app"
+    },
+    "android": {
+      "package": "com.meeqat.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#002720"
+      },
+      "edgeToEdgeEnabled": true,
+      "permissions": [
+        "WAKE_LOCK",
+        "RECEIVE_BOOT_COMPLETED",
+        "FOREGROUND_SERVICE",
+        "SCHEDULE_EXACT_ALARM"
+      ]
+    },
+    "notification": {
+      "icon": "./assets/icon.png",
+      "color": "#FFD700"
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/icon.png",
+          "color": "#FFD700",
+          "sounds": [
+            "./assets/audio/adhan.mp3"
+          ]
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "472f9037-f716-4dfc-a722-8c3ddc12754d"
+      }
+    }
+  }
+}
